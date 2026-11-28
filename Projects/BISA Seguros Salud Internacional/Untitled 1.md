@@ -16,3 +16,14 @@ Solicitud: Incluir dentro de la Web de agentes la posibilidad de descarga y env√
 
 Webapp de Agentes
 ```
+
+
+Revisar:
+
+![[Pasted image 20261127160750.png]]
+
+Scripts para borrar
+Reembolsos
+Renovaciones
+Cartas Garantia
+Pagos SWIFT

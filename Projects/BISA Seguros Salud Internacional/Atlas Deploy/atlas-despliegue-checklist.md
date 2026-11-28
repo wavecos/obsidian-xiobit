@@ -5,6 +5,11 @@
 
 ---
 
+```
+https://200.105.170.156
+```
+
+
 ## A. Insumos de BISA (verificar ANTES de arrancar)
 
 - [x] Acceso al servidor RHEL 9/10 (usuario con `sudo`)
